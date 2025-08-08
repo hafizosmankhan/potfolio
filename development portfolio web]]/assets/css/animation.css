@@ -1,0 +1,35 @@
+
+/* hero section animation */
+
+/* hero image animation */
+
+@keyframes hero-img {
+  0% {
+    border-radius: 60% 40% 55% 45% / 50% 45% 55% 50%;
+  }
+  50% {
+    border-radius: 50% 60% 45% 55% / 60% 50% 40% 60%;
+  }
+  100% {
+    border-radius: 65% 35% 60% 40% / 45% 60% 40% 55%;
+  }
+}
+
+
+/* end hero animation */
+
+
+/* about us animation */
+
+@keyframes about-us-heading {
+
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
